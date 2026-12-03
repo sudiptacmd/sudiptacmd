@@ -80,12 +80,12 @@ Selected websites and applications I've built for clients:
 <summary>Open the plain-text stats</summary>
 
 <!-- STATS:START -->
-Updated 2026-12-01 (UTC). Public data only.
+Updated 2026-12-03 (UTC). Public data only.
 
-- Days On Github: **2,595**
-- Public Repos: **16**
-- Stars Earned: **463**
-- Followers: **20**
+- Days On Github: **2,597**
+- Public Repos: **18**
+- Stars Earned: **712**
+- Followers: **26**
 
 Joined 2019-10-24. Stars count owned public repositories, excluding forks.
 <!-- STATS:END -->
