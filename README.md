@@ -29,7 +29,9 @@ Kaleidb and Kinora run on Windows, macOS and Linux.
 
 - **AI retrieval and voice at GetLevrg.** I indexed a 60-book knowledge library, grounded answers in cited source passages and built the ElevenLabs voice layer. [AI engineering experience](https://sudipta.seltiv.com/#ai-engineering)
 - **Full-stack commerce at Promusic Bangladesh.** I built the storefront and admin tools, integrated SSLCommerz payments and connected Pathao courier dispatch. [Promusic Bangladesh storefront](https://www.promusic.com.bd/)
-- **Expressive Communications Ltd.** I joined as a Full-Stack Developer in 2024 and was promoted to Software Engineer & Technical Lead in 2025. I lead the team that builds and maintains production infrastructure for more than 50 clients. [Work experience](https://sudipta.seltiv.com/#experience)
+- **Expressive Communications Ltd.** (Oct 2024–Present). I lead the team that builds and maintains production infrastructure for more than 50 clients. [Work experience](https://sudipta.seltiv.com/#experience)
+  - **Lead Software Engineer** (Oct 2025–Present)
+  - **Software Engineer** (Oct 2024–Oct 2025)
 
 I work with TypeScript, React, Next.js, Python, FastAPI and Django for web and AI systems, Kotlin for Android, and Rust for desktop software. I also use AI pair programmers during development.
 
