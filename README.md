@@ -36,12 +36,12 @@ Alongside my engineering work, I conduct research in artificial intelligence, ma
 <summary>Public GitHub statistics</summary>
 
 <!-- STATS:START -->
-Updated 2026-12-22 (UTC). Public data only.
+Updated 2026-12-23 (UTC). Public data only.
 
-- Days On Github: **2,616**
+- Days On Github: **2,617**
 - Public Repos: **20**
-- Stars Earned: **4503**
-- Followers: **113**
+- Stars Earned: **4684**
+- Followers: **117**
 
 Joined 2019-10-24. Stars count owned public repositories, excluding forks.
 <!-- STATS:END -->
